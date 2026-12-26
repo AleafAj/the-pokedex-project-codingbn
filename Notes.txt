@@ -1,0 +1,136 @@
+Title: Trainer's Essential Pokedex 
+
+[User Input Pokémon ID] -> Live Search using filter
+
+Show result for ___ pokemons. (Status)
+
+Pokémon Card:
+-Image
+-Id
+-Name
+-Type 1 | Type 2?
+-flavor text
+
+
+
+Old app.jsx
+
+turn (
+    <div>
+      <Header />
+      <main>
+        <h1 className="text-6xl fontbold text-blue-700 underline">{region} Starter Pokemon</h1>
+        <p >Explore the Starter Pokemon</p>
+        <p>{starters.length} starter Pokémon</p>
+        <p>First pick: {starters[0]}</p>
+        <p>Last pick: {starters[starters.length - 1]}</p>
+        <p>{showReady()}</p>
+        <section id="starter_roster">
+          <ol id="starter_list">
+            {/* {starterList()} */}
+            <li>Bulbasaur</li>
+            <li>Charmander</li>
+            <li>Squirtle</li>
+          </ol>
+        </section>
+        <section id="my_first_pick">
+          <h3>My First Pick</h3>
+          <p>I chose Bulbasaur because it gives competitive advantage during the early game. </p>
+          <p>"Let's make the place humid!"-Bubasaur,2026</p>
+        </section>
+        <div><section id="poke_card">
+          <h1>My Pokédex</h1>
+          <PokemonCard />
+        </section></div>
+
+      </main>
+      <Footer />
+    </div>
+
+
+const bulbasaur = {
+    id: 1, name: "Bulbasaur", type: "Grass",
+
+    description: "A Grass-type starter Pokémon.", section: "Kanto Starters"
+  };
+
+  const charmander = {
+    id: 4, name: "Charmander", type: "Fire",
+
+    description: "A Fire-type starter Pokémon.", section: "Kanto Starters"
+  };
+
+  const squirtle = {
+    id: 7, name: "Squirtle", type: "Water",
+
+    description: "A Water-type starter Pokémon.", section: "Kanto Starters"
+  };
+
+  const pikachu = {
+    id: 25, name: "Pikachu", type: "Electric",
+
+    description: "An Electric-type hidden starter Pokémon.", section: "Other Kanto Pokémon"
+  };
+
+  const geodude = {
+    id: 74, name: "Geodude", type: "Rock",
+
+    description: "A Rock-type Pokémon. No legs. Reminder!DO NOT SKIP LEG DAY!", section: "Other Kanto Pokémon"
+  };
+
+  const eevee = {
+    id: 133, name: "Eevee", type: "Normal",
+
+    description: "A normal type that has many evolutions.", section: "Other Kanto Pokémon"
+  };
+
+
+{<Button variant="outline">Button</Button> */ }
+
+    {<button
+                type="button"
+                className="rounded-lg bg-indigo-700 px-4 py-2 text-white hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700"
+            >
+                Explore Pokémon
+            </button> 
+
+
+const pokemon = [{
+    id: 1, name: "Bulbasaur", type: "Grass",
+
+    description: "A Grass-type starter Pokémon.", section: "Kanto Starters"
+  }, {
+    id: 4, name: "Charmander", type: "Fire",
+
+    description: "A Fire-type starter Pokémon.", section: "Kanto Starters"
+  }, {
+    id: 7, name: "Squirtle", type: "Water",
+
+    description: "A Water-type starter Pokémon.", section: "Kanto Starters"
+  }, {
+    id: 25, name: "Pikachu", type: "Electric",
+
+    description: "An Electric-type hidden starter Pokémon.", section: "Other Kanto Pokémon"
+  }, {
+    id: 74, name: "Geodude", type: "Rock",
+
+    description: "A Rock-type Pokémon. No legs. Reminder!DO NOT SKIP LEG DAY!", section: "Other Kanto Pokémon"
+  }, {
+    id: 133, name: "Eevee", type: "Normal",
+
+    description: "A normal type that has many evolutions.", section: "Other Kanto Pokémon"
+  }];
+
+  Home page
+
+  [Team Builder] -> Add graphic and display it in row.
+
+  [Filter] -> Add filter for gen, define the range of pokemon id in each gen. Default gen 1. Only fetch other pokemon data when other gen selected.
+
+  [PokemonCard] -> Only show a section for selected Gen labeled "Pokemon from Gen __"
+  [PokemonNotes]
+
+
+  FetchPokemon
+
+  Only calls when no data available in local storage. Only fetch name and typings.
